@@ -1,0 +1,23 @@
+{
+  "name": "@makepay/sap-commerce",
+  "version": "0.1.0",
+  "description": "SAP Commerce Cloud payment extension skeleton for MakePay hosted checkout.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "makepay",
+    "sap-commerce",
+    "hybris",
+    "payments",
+    "commerce-cloud",
+    "java"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
+

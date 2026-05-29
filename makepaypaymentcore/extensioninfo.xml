@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extensioninfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="extensioninfo.xsd">
+    <extension name="makepaypaymentcore">
+        <requires-extension name="payment"/>
+        <requires-extension name="commercefacades"/>
+        <coremodule generated="true" manager="io.makepay.sapcommerce.MakePayPaymentCoreManager" package="io.makepay.sapcommerce"/>
+    </extension>
+</extensioninfo>
+

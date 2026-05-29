@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<items xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="items.xsd">
+    <itemtypes>
+        <itemtype code="MakePayPaymentInfo" extends="PaymentInfo" autocreate="true" generate="true">
+            <attributes>
+                <attribute qualifier="makepayPaymentLinkUid" type="java.lang.String">
+                    <persistence type="property"/>
+                </attribute>
+                <attribute qualifier="makepayPaymentLinkUrl" type="java.lang.String">
+                    <persistence type="property"/>
+                </attribute>
+            </attributes>
+        </itemtype>
+    </itemtypes>
+</items>
+

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="makePayClient" class="io.makepay.sapcommerce.client.MakePayClient">
+        <property name="baseUrl" value="${makepay.baseUrl:https://www.makecrypto.io}"/>
+        <property name="keyId" value="${makepay.keyId}"/>
+        <property name="keySecret" value="${makepay.keySecret}"/>
+    </bean>
+
+    <bean id="makePayPaymentService" class="io.makepay.sapcommerce.service.MakePayPaymentService">
+        <property name="makePayClient" ref="makePayClient"/>
+        <property name="returnUrl" value="${makepay.returnUrl}"/>
+    </bean>
+
+    <bean id="makePayPaymentFacade" class="io.makepay.sapcommerce.facade.MakePayPaymentFacade">
+        <property name="makePayPaymentService" ref="makePayPaymentService"/>
+    </bean>
+</beans>
+
